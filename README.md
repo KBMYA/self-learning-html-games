@@ -2,7 +2,7 @@
 
 Browser games for first-year computing topics: number systems, logic gates, Boolean algebra and Python fundamentals. I made them for my students in Programming for AI (AAC6104) at Multimedia University, Malaysia, as self-study material alongside the lectures and tutorials.
 
-**Play them here:** https://kbmya.github.io/self-learning-games/
+**Play them here:** https://kbmya.github.io/self-learning-html-games/
 
 ![The landing page with the four sets of games](docs/screenshots/index.png)
 
